@@ -51,4 +51,4 @@ breakthroughs — at thisisuche.io and on TikTok @vvvip_valentine.
 
 ---
 
-*Follow the journey → [tt:vvvip_valentine](website: https://thisisuche.io)*
+*Follow the journey → [tt: vvvip_valentine](website: https://thisisuche.io)*
